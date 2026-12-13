@@ -1,0 +1,14 @@
+Quantity,Manufacturer Part Number,Manufacturer,Description,Package,Designator
+25,BPW34S,VISHAY,Photodiode PIN 900nm SMD (19 requis + 6 rab),SMD,D1-D19
+7,TLV274IPWR,Texas Instruments,Quadruple Ampli-Op faible bruit TSSOP-14 (5 requis + 2 rab),TSSOP-14,U1-U5
+2,AMS1117-3.3,Advanced Monolithic Systems,Regulateur LDO 3.3V SOT-223,SOT-223,U_REG
+50,0805W8F1005T5E,UNI-ROYAL,Resistance 10M Ohm 1% 0805 (contre-reaction),0805,R_FB1-R_FB19
+50,0805W8F1004T5E,UNI-ROYAL,Resistance 1M Ohm 1% 0805 (polarisation),0805,R_BIAS1-R_BIAS19
+50,CL21C010CBANNNC,Samsung Electro-Mechanics,Condensateur 1pF 50V C0G/NP0 0805 (integration),0805,C_FB1-C_FB19
+50,CL21B104KBCNNNC,Samsung Electro-Mechanics,Condensateur 100nF 50V X7R 0805 (liaison + decouplage),0805,C_IN1-C_IN19
+10,CL21A106KAYNNNE,Samsung Electro-Mechanics,Condensateur 10uF 25V X5R 0805 (filtrage alim),0805,C_BULK1-C_BULK5
+7,LM339N,Texas Instruments,Quadruple comparateur DIP-14 carte externe (5 requis + 2 rab),DIP-14,COMP1-COMP5
+30,MFR-25FBF52-10K,YAGEO,Resistance 10k Ohm 1/4W traversante (pull-up LM339),Axial,R_PU1-R_PU19
+30,MFR-25FBF52-1K,YAGEO,Resistance 1k Ohm 1/4W traversante (pont seuil),Axial,R_TH1-R_TH2
+30,CC0805KRX7R9BB222,YAGEO,Condensateur 2.2nF (allongement impulsion 22 us),0805,C_HOLD1-C_HOLD19
+2,3296W-1-202LF,Bourns,Potentiometre multitours 2k Ohm reglage seuil,Through-Hole,RV1

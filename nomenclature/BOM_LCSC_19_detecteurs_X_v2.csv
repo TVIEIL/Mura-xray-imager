@@ -1,0 +1,14 @@
+Comment,Designator,Footprint,LCSC Part #,Manufacturer Part #,Quantity
+Photodiode PIN X-Ray (19 + 6 rab),D1-D19,SMD-2,C3000801,BPW34S,25
+Quad Ampli-Op faible bruit TSSOP-14 (5 + 2 rab),U1-U5,TSSOP-14,C2877103,TLV274IPWR,7
+Regulateur LDO 3.3V SOT-223,U6,SOT-223,C6186,AMS1117-3.3,5
+Resistance 10M Ohm 1% 0805 (contre-reaction),R1-R19,0805,C26108,0805W8F1005T5E,100
+Resistance 1M Ohm 1% 0805 (polarisation),R20-R38,0805,C17514,0805W8F1004T5E,100
+Condensateur 1pF 50V C0G/NP0 0805 (integration),C1-C19,0805,C14971,CC0805CRNPO9BN1R0,50
+Condensateur 100nF 50V X7R 0805 (liaison/decouplage),C20-C45,0805,C1711,CL21B104KBCNNNC,60
+Condensateur 10uF 25V X5R 0805 (filtrage alim),C46-C47,0805,C15850,CL21A106KAYNNNE,20
+Quadruple comparateur DIP-14 carte externe,U7-U11,DIP-14,C39202084,LM339N,7
+Resistance 10k Ohm 1/4W traversante (pull-up),R40-R60,Axial,C25744,0805W8F1002T5E,100
+Resistance 1k Ohm 1/4W traversante (pont seuil),R61-R62,Axial,C1364484,MFR-25FBF52-1K,40
+Condensateur 2.2nF 50V 0805 (allongement 22us),C50-C68,0805,C107146,CC0805KRX7R9BB222,100
+Potentiometre multitours 2k Ohm reglage seuil,RV1,Through-Hole,C118952,3296W-1-202LF,2
