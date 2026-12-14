@@ -25,8 +25,8 @@ def gerber_header(layer_desc):
         "%ADD10C,0.250000*%",   # Piste standard 0.25 mm (10 mil)
         "%ADD11C,0.200000*%",   # Piste fine 0.20 mm (8 mil)
         "%ADD12C,0.150000*%",   # Trait sérigraphie / contour 0.15 mm
-        "%ADD13C,0.700000*%",   # Pastille Via 0.70 mm
-        "%ADD14C,0.950000*%",   # Ouverture vernis Via 0.95 mm
+        "%ADD13C,0.600000*%",   # Pastille Via 0.60 mm (corrigé pour dégagement > 0.4 mm)
+        "%ADD14C,0.850000*%",   # Ouverture vernis Via 0.85 mm
         "%ADD15R,1.400000X1.800000*%",  # Pastille BPW34S
         "%ADD16R,1.600000X2.000000*%",  # Vernis BPW34S
         "%ADD17R,1.350000X0.380000*%",  # Pastille TSSOP-14
@@ -72,6 +72,7 @@ def build_all():
     # 3. 19 Photodiodes BPW34S sur TOP (Y = 5.42 + i * 4.12 mm)
     pas_y = 4.12
     y_start = 5.42
+    x_via = 10.15  # Centré entre les broches TSSOP-14 (9.425 mm) et le rail V_ref (10.875 mm)
     for i in range(19):
         yc = y_start + i * pas_y
         # Pastille Cathode (gauche X=3.8) + piste vers rail +V_bias (X=1.0)
@@ -79,15 +80,15 @@ def build_all():
         flash_pad(gts, 16, 3.8, yc)
         draw_line(gtl, 10, 1.0, yc, 3.8, yc)
 
-        # Pastille Anode (droite X=8.2) + piste vers Via (X=9.8)
+        # Pastille Anode (droite X=8.2) + piste vers Via (X=10.15)
         flash_pad(gtl, 15, 8.2, yc)
         flash_pad(gts, 16, 8.2, yc)
-        draw_line(gtl, 10, 8.2, yc, 9.8, yc)
+        draw_line(gtl, 10, 8.2, yc, x_via, yc)
 
-        # Via traversant (X=9.8, Y=yc)
-        flash_pad(gtl, 13, 9.8, yc)
-        flash_pad(gbl, 13, 9.8, yc)
-        drills.append((9.8, yc))
+        # Via traversant (X=10.15, Y=yc)
+        flash_pad(gtl, 13, x_via, yc)
+        flash_pad(gbl, 13, x_via, yc)
+        drills.append((x_via, yc))
 
         # Cadre sérigraphie BPW34S sur TOP
         draw_line(gto, 12, 4.7, yc - 1.7, 7.3, yc - 1.7)
@@ -156,7 +157,7 @@ def build_all():
     drl = [
         "M48",
         "METRIC,TZ",
-        "T1C0.350",
+        "T1C0.300",
         "%",
         "G90",
         "G05",
