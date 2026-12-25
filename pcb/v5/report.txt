@@ -1,0 +1,25 @@
+Attention: Correction de largeur. La valeur de correction doit être dans la plage  [0,000001 mm; 0,199999 mm]  pour les règles actuelles de conception.
+Tracé en '/home/vieil/pcb/v5/v5-F_Cu.gbr'.
+Tracé en '/home/vieil/pcb/v5/v5-B_Cu.gbr'.
+Tracé en '/home/vieil/pcb/v5/v5-F_Paste.gbr'.
+Tracé en '/home/vieil/pcb/v5/v5-B_Paste.gbr'.
+Tracé en '/home/vieil/pcb/v5/v5-F_Silkscreen.gbr'.
+Tracé en '/home/vieil/pcb/v5/v5-B_Silkscreen.gbr'.
+Tracé en '/home/vieil/pcb/v5/v5-F_Mask.gbr'.
+Tracé en '/home/vieil/pcb/v5/v5-B_Mask.gbr'.
+Tracé en '/home/vieil/pcb/v5/v5-Edge_Cuts.gbr'.
+Création du fichier Gerber "job" '/home/vieil/pcb/v5/v5-job.gbrjob'.
+Info: Fini.
+Tracé en '/home/vieil/pcb/v5/gerber/v5-F_Cu.gbr'.
+Tracé en '/home/vieil/pcb/v5/gerber/v5-B_Cu.gbr'.
+Tracé en '/home/vieil/pcb/v5/gerber/v5-F_Paste.gbr'.
+Tracé en '/home/vieil/pcb/v5/gerber/v5-B_Paste.gbr'.
+Tracé en '/home/vieil/pcb/v5/gerber/v5-F_Silkscreen.gbr'.
+Tracé en '/home/vieil/pcb/v5/gerber/v5-B_Silkscreen.gbr'.
+Tracé en '/home/vieil/pcb/v5/gerber/v5-F_Mask.gbr'.
+Tracé en '/home/vieil/pcb/v5/gerber/v5-B_Mask.gbr'.
+Tracé en '/home/vieil/pcb/v5/gerber/v5-Edge_Cuts.gbr'.
+Création du fichier Gerber "job" '/home/vieil/pcb/v5/gerber/v5-job.gbrjob'.
+Info: Fini.
+Info: Fini.
+Info: Fini.

@@ -1,0 +1,62 @@
+** Drc report for v5.kicad_pcb **
+** Created on 2026-12-25T14:38:20+0100 **
+** Report includes: Erreurs, Avertissements **
+
+** Found 13 DRC violations **
+[copper_edge_clearance]: Violation d'isolation du contour du CI (configuration des contraintes du contour du PCB isolation 0,5000 mm; réel 0,4098 mm)
+    Règle: configuration des contraintes du contour du PCB; error
+    @(93,0000 mm, 44,5000 mm): Rectangle sur Edge.Cuts
+    @(111,4902 mm, 61,1277 mm): Piste [OUT_18] sur B.Cu, long. 9,8856 mm
+[copper_edge_clearance]: Violation d'isolation du contour du CI (configuration des contraintes du contour du PCB isolation 0,5000 mm; réel 0,4098 mm)
+    Règle: configuration des contraintes du contour du PCB; error
+    @(93,0000 mm, 44,5000 mm): Rectangle sur Edge.Cuts
+    @(111,4902 mm, 148,6055 mm): Piste [OUT_18] sur B.Cu, long. 87,4778 mm
+[copper_edge_clearance]: Violation d'isolation du contour du CI (configuration des contraintes du contour du PCB isolation 0,5000 mm; réel 0,4098 mm)
+    Règle: configuration des contraintes du contour du PCB; error
+    @(93,0000 mm, 44,5000 mm): Rectangle sur Edge.Cuts
+    @(108,0566 mm, 152,0391 mm): Piste [OUT_18] sur B.Cu, long. 4,8558 mm
+[copper_edge_clearance]: Violation d'isolation du contour du CI (configuration des contraintes du contour du PCB isolation 0,5000 mm; réel 0,4902 mm)
+    Règle: configuration des contraintes du contour du PCB; error
+    @(93,0000 mm, 44,5000 mm): Rectangle sur Edge.Cuts
+    @(96,9573 mm, 155,6098 mm): Via [OUT_16] sur F.Cu - B.Cu
+[silk_overlap]: Recouvrement de sérigraphie
+    Règle: configuration des contraintes de la sérigraphie; warning
+    @(105,7350 mm, 50,6512 mm): Segment de C18 sur B.Silkscreen
+    @(106,3500 mm, 50,9125 mm): Champ référence de R18
+[silk_overlap]: Recouvrement de sérigraphie
+    Règle: configuration des contraintes de la sérigraphie; warning
+    @(98,5000 mm, 62,9125 mm): Champ référence de C19
+    @(97,9350 mm, 62,6512 mm): Segment de C19 sur B.Silkscreen
+[silk_overlap]: Recouvrement de sérigraphie
+    Règle: configuration des contraintes de la sérigraphie; warning
+    @(106,3500 mm, 84,0000 mm): Champ référence de R15
+    @(105,7350 mm, 83,7387 mm): Segment de C15 sur B.Silkscreen
+[silk_overlap]: Recouvrement de sérigraphie
+    Règle: configuration des contraintes de la sérigraphie; warning
+    @(99,2650 mm, 132,6396 mm): Segment de R1 sur B.Silkscreen
+    @(98,6800 mm, 132,4500 mm): Champ référence de C1
+[silk_overlap]: Recouvrement de sérigraphie
+    Règle: configuration des contraintes de la sérigraphie; warning
+    @(106,3500 mm, 123,8825 mm): Champ référence de R7
+    @(105,7350 mm, 123,6587 mm): Segment de C7 sur B.Silkscreen
+[silk_overlap]: Recouvrement de sérigraphie
+    Règle: configuration des contraintes de la sérigraphie; warning
+    @(106,3800 mm, 91,9700 mm): Champ référence de R10
+    @(105,7350 mm, 91,6887 mm): Segment de C10 sur B.Silkscreen
+[silk_overlap]: Recouvrement de sérigraphie
+    Règle: configuration des contraintes de la sérigraphie; warning
+    @(106,3500 mm, 111,9700 mm): Champ référence de R6
+    @(105,7350 mm, 111,7087 mm): Segment de C6 sur B.Silkscreen
+[silk_overlap]: Recouvrement de sérigraphie
+    Règle: configuration des contraintes de la sérigraphie; warning
+    @(106,3500 mm, 103,9200 mm): Champ référence de R11
+    @(105,7350 mm, 103,6587 mm): Segment de C11 sur B.Silkscreen
+[silk_over_copper]: Sérigraphie tronquée par masque de soudure
+    Forçage local; warning
+    @(98,5000 mm, 62,9125 mm): Champ référence de C19
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** End of Report **

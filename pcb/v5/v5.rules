@@ -1,0 +1,47 @@
+
+(rules PCB v5.dsn
+  (snapAngle 
+    fortyfive_degree
+  )
+  (rule
+    (width 200.0)
+    (clearance 200.0)
+    (clearance 100.0 (type smd_to_turn_gap))
+    (clearance 50.0 (type smd))
+    (clearance 250.0 (type "board_edge"))
+  )
+  (padstack "Via[0-1]_600:300_um"
+    (shape
+      (circle F.Cu 600.0 0.0 0.0)
+    )
+    (shape
+      (circle B.Cu 600.0 0.0 0.0)
+    )
+    (attach off)
+  )
+  (via 
+    "Via[0-1]_600:300_um" "Via[0-1]_600:300_um" default
+  )
+  (viaRule
+    default "Via[0-1]_600:300_um"
+  )
+  (viaRule
+    default "Via[0-1]_600:300_um"
+  )
+  (class default
+    "OUT_1" "PD_1" "OUT_2" "PD_2" "PD_3" "OUT_3" "OUT_4" "PD_4"
+    "OUT_5" "PD_5" "OUT_6" "PD_6" "PD_7" "OUT_7" "PD_8" "OUT_8"
+    "OUT_9" "PD_9" "OUT_10" "PD_10" "PD_11" "OUT_11" "PD_12" "OUT_12"
+    "OUT_13" "PD_13" "PD_14" "OUT_14" "OUT_15" "PD_15" "PD_16" "OUT_16"
+    "OUT_17" "PD_17" "PD_18" "OUT_18" "PD_19" "OUT_19" +3.3V GND
+    "V_ref" "unconnected-(U5-4OUT-Pad14)" "unconnected-(U5-4IN--Pad13)"
+    (clearance_class default)
+    (via_rule default)
+    (rule
+      (width 200.0)
+    )
+    (circuit 
+      (use_layer F.Cu B.Cu)
+    )
+  )
+)

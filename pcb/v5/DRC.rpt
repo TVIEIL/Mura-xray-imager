@@ -1,0 +1,722 @@
+** Drc report for v5.kicad_pcb **
+** Created on 2026-12-25T13:44:00+0100 **
+** Report includes: Erreurs, Avertissements **
+
+** Found 15 DRC violations **
+[copper_edge_clearance]: Violation d'isolation du contour du CI (configuration des contraintes du contour du PCB isolation 0,5000 mm; réel 0,1500 mm)
+    Règle: configuration des contraintes du contour du PCB; error
+    @(93,0000 mm, 44,5000 mm): Rectangle sur Edge.Cuts
+    @(96,3300 mm, 154,7000 mm): Pad MP [<no net>] de J1 sur F.Cu
+[copper_edge_clearance]: Violation d'isolation du contour du CI (configuration des contraintes du contour du PCB isolation 0,5000 mm; réel 0,1500 mm)
+    Règle: configuration des contraintes du contour du PCB; error
+    @(93,0000 mm, 44,5000 mm): Rectangle sur Edge.Cuts
+    @(110,1700 mm, 154,7000 mm): Pad MP [<no net>] de J1 sur F.Cu
+[silk_overlap]: Recouvrement de sérigraphie
+    Règle: configuration des contraintes de la sérigraphie; warning
+    @(105,7350 mm, 50,6512 mm): Segment de C18 sur B.Silkscreen
+    @(106,3500 mm, 50,9125 mm): Champ référence de R18
+[silk_overlap]: Recouvrement de sérigraphie
+    Règle: configuration des contraintes de la sérigraphie; warning
+    @(106,3500 mm, 84,0000 mm): Champ référence de R15
+    @(105,7350 mm, 83,7387 mm): Segment de C15 sur B.Silkscreen
+[silk_overlap]: Recouvrement de sérigraphie
+    Règle: configuration des contraintes de la sérigraphie; warning
+    @(106,3800 mm, 91,9700 mm): Champ référence de R10
+    @(105,7350 mm, 91,6887 mm): Segment de C10 sur B.Silkscreen
+[silk_overlap]: Recouvrement de sérigraphie
+    Règle: configuration des contraintes de la sérigraphie; warning
+    @(97,9350 mm, 62,6512 mm): Segment de C19 sur B.Silkscreen
+    @(98,5000 mm, 62,9125 mm): Champ référence de C19
+[silk_overlap]: Recouvrement de sérigraphie
+    Règle: configuration des contraintes de la sérigraphie; warning
+    @(106,3500 mm, 103,9200 mm): Champ référence de R11
+    @(105,7350 mm, 103,6587 mm): Segment de C11 sur B.Silkscreen
+[silk_overlap]: Recouvrement de sérigraphie
+    Règle: configuration des contraintes de la sérigraphie; warning
+    @(99,2650 mm, 132,6396 mm): Segment de R1 sur B.Silkscreen
+    @(98,6800 mm, 132,4500 mm): Champ référence de C1
+[silk_overlap]: Recouvrement de sérigraphie
+    Règle: configuration des contraintes de la sérigraphie; warning
+    @(106,3500 mm, 123,8825 mm): Champ référence de R7
+    @(105,7350 mm, 123,6587 mm): Segment de C7 sur B.Silkscreen
+[silk_overlap]: Recouvrement de sérigraphie
+    Règle: configuration des contraintes de la sérigraphie; warning
+    @(106,3500 mm, 111,9700 mm): Champ référence de R6
+    @(105,7350 mm, 111,7087 mm): Segment de C6 sur B.Silkscreen
+[silk_over_copper]: Sérigraphie tronquée par masque de soudure
+    Forçage local; warning
+    @(98,5000 mm, 62,9125 mm): Champ référence de C19
+[silk_edge_clearance]: Sérigraphie tronquée par bord de PCB
+    Règle: configuration des contraintes de la sérigraphie; warning
+    @(93,0000 mm, 44,5000 mm): Rectangle sur Edge.Cuts
+    @(94,9250 mm, 156,3900 mm): Segment de J1 sur F.Silkscreen
+[silk_edge_clearance]: Sérigraphie tronquée par bord de PCB
+    Règle: configuration des contraintes de la sérigraphie; warning
+    @(93,0000 mm, 44,5000 mm): Rectangle sur Edge.Cuts
+    @(95,0350 mm, 156,3900 mm): Segment de J1 sur F.Silkscreen
+[silk_edge_clearance]: Sérigraphie tronquée par bord de PCB
+    Règle: configuration des contraintes de la sérigraphie; warning
+    @(93,0000 mm, 44,5000 mm): Rectangle sur Edge.Cuts
+    @(111,4650 mm, 156,3900 mm): Segment de J1 sur F.Silkscreen
+[silk_edge_clearance]: Sérigraphie tronquée par bord de PCB
+    Règle: configuration des contraintes de la sérigraphie; warning
+    @(93,0000 mm, 44,5000 mm): Rectangle sur Edge.Cuts
+    @(111,5750 mm, 156,3900 mm): Segment de J1 sur F.Silkscreen
+
+** Found 163 unconnected pads **
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(99,5000 mm, 153,0000 mm): Pad 4 [OUT_1] de J1 sur F.Cu
+    @(100,6875 mm, 135,4375 mm): Pad 1 [OUT_1] de U1 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(100,0000 mm, 131,5000 mm): Pad 2 [OUT_1] de R1 sur B.Cu
+    @(97,0000 mm, 131,5000 mm): Pad 2 [OUT_1] de C1 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(100,6875 mm, 135,4375 mm): Pad 1 [OUT_1] de U1 sur B.Cu
+    @(100,0000 mm, 131,5000 mm): Pad 2 [OUT_1] de R1 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(100,0000 mm, 133,3250 mm): Pad 1 [PD_1] de R1 sur B.Cu
+    @(97,0000 mm, 133,4000 mm): Pad 1 [PD_1] de C1 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(101,3375 mm, 135,4375 mm): Pad 2 [PD_1] de U1 sur B.Cu
+    @(100,0000 mm, 133,3250 mm): Pad 1 [PD_1] de R1 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(105,5500 mm, 145,5000 mm): Pad 2 [PD_1] de D1 sur F.Cu
+    @(101,3375 mm, 135,4375 mm): Pad 2 [PD_1] de U1 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(100,0000 mm, 153,0000 mm): Pad 5 [OUT_2] de J1 sur F.Cu
+    @(104,5875 mm, 135,4375 mm): Pad 7 [OUT_2] de U1 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(105,0000 mm, 131,5200 mm): Pad 2 [OUT_2] de C2 sur B.Cu
+    @(104,5875 mm, 135,4375 mm): Pad 7 [OUT_2] de U1 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(108,0000 mm, 131,5575 mm): Pad 2 [OUT_2] de R2 sur B.Cu
+    @(105,0000 mm, 131,5200 mm): Pad 2 [OUT_2] de C2 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(103,9375 mm, 135,4375 mm): Pad 6 [PD_2] de U1 sur B.Cu
+    @(105,5500 mm, 140,5000 mm): Pad 2 [PD_2] de D2 sur F.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(105,0000 mm, 133,4200 mm): Pad 1 [PD_2] de C2 sur B.Cu
+    @(103,9375 mm, 135,4375 mm): Pad 6 [PD_2] de U1 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(108,0000 mm, 133,3825 mm): Pad 1 [PD_2] de R2 sur B.Cu
+    @(105,0000 mm, 133,4200 mm): Pad 1 [PD_2] de C2 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(103,9375 mm, 141,1625 mm): Pad 9 [PD_3] de U1 sur B.Cu
+    @(105,0000 mm, 145,3325 mm): Pad 1 [PD_3] de C3 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(105,0000 mm, 145,3325 mm): Pad 1 [PD_3] de C3 sur B.Cu
+    @(108,0000 mm, 145,2950 mm): Pad 1 [PD_3] de R3 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(105,6000 mm, 135,5000 mm): Pad 2 [PD_3] de D3 sur F.Cu
+    @(103,9375 mm, 141,1625 mm): Pad 9 [PD_3] de U1 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(104,5875 mm, 141,1625 mm): Pad 8 [OUT_3] de U1 sur B.Cu
+    @(105,0000 mm, 143,4325 mm): Pad 2 [OUT_3] de C3 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(105,0000 mm, 143,4325 mm): Pad 2 [OUT_3] de C3 sur B.Cu
+    @(108,0000 mm, 143,4700 mm): Pad 2 [OUT_3] de R3 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(105,0000 mm, 143,4325 mm): Pad 2 [OUT_3] de C3 sur B.Cu
+    @(100,5000 mm, 153,0000 mm): Pad 6 [OUT_3] de J1 sur F.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(97,0000 mm, 145,3500 mm): Pad 2 [OUT_4] de C4 sur B.Cu
+    @(100,0000 mm, 143,5250 mm): Pad 2 [OUT_4] de R4 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(97,0000 mm, 145,3500 mm): Pad 2 [OUT_4] de C4 sur B.Cu
+    @(101,0000 mm, 153,0000 mm): Pad 7 [OUT_4] de J1 sur F.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(100,0000 mm, 143,5250 mm): Pad 2 [OUT_4] de R4 sur B.Cu
+    @(100,6875 mm, 141,1625 mm): Pad 14 [OUT_4] de U1 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(97,0000 mm, 143,4500 mm): Pad 1 [PD_4] de C4 sur B.Cu
+    @(100,0000 mm, 145,3500 mm): Pad 1 [PD_4] de R4 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(100,0000 mm, 145,3500 mm): Pad 1 [PD_4] de R4 sur B.Cu
+    @(101,3375 mm, 141,1625 mm): Pad 13 [PD_4] de U1 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(105,5500 mm, 130,5000 mm): Pad 2 [PD_4] de D4 sur F.Cu
+    @(101,3375 mm, 141,1625 mm): Pad 13 [PD_4] de U1 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(100,0000 mm, 112,9125 mm): Pad 2 [OUT_5] de R5 sur B.Cu
+    @(97,0000 mm, 112,9500 mm): Pad 2 [OUT_5] de C5 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(100,6875 mm, 115,0875 mm): Pad 1 [OUT_5] de U2 sur B.Cu
+    @(100,0000 mm, 112,9125 mm): Pad 2 [OUT_5] de R5 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(101,5000 mm, 153,0000 mm): Pad 8 [OUT_5] de J1 sur F.Cu
+    @(100,6875 mm, 115,0875 mm): Pad 1 [OUT_5] de U2 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(100,0000 mm, 111,0875 mm): Pad 1 [PD_5] de R5 sur B.Cu
+    @(97,0000 mm, 111,0500 mm): Pad 1 [PD_5] de C5 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(101,3375 mm, 115,0875 mm): Pad 2 [PD_5] de U2 sur B.Cu
+    @(100,0000 mm, 111,0875 mm): Pad 1 [PD_5] de R5 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(105,5500 mm, 125,5000 mm): Pad 2 [PD_5] de D5 sur F.Cu
+    @(101,3375 mm, 115,0875 mm): Pad 2 [PD_5] de U2 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(104,5875 mm, 115,0875 mm): Pad 7 [OUT_6] de U2 sur B.Cu
+    @(102,0000 mm, 153,0000 mm): Pad 9 [OUT_6] de J1 sur F.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(105,0000 mm, 112,9200 mm): Pad 2 [OUT_6] de C6 sur B.Cu
+    @(104,5875 mm, 115,0875 mm): Pad 7 [OUT_6] de U2 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(108,0000 mm, 112,8825 mm): Pad 2 [OUT_6] de R6 sur B.Cu
+    @(105,0000 mm, 112,9200 mm): Pad 2 [OUT_6] de C6 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(103,9375 mm, 115,0875 mm): Pad 6 [PD_6] de U2 sur B.Cu
+    @(105,5500 mm, 120,5000 mm): Pad 2 [PD_6] de D6 sur F.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(105,0000 mm, 111,0200 mm): Pad 1 [PD_6] de C6 sur B.Cu
+    @(103,9375 mm, 115,0875 mm): Pad 6 [PD_6] de U2 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(108,0000 mm, 111,0575 mm): Pad 1 [PD_6] de R6 sur B.Cu
+    @(105,0000 mm, 111,0200 mm): Pad 1 [PD_6] de C6 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(103,9375 mm, 120,8125 mm): Pad 9 [PD_7] de U2 sur B.Cu
+    @(105,0000 mm, 122,9700 mm): Pad 1 [PD_7] de C7 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(105,0000 mm, 122,9700 mm): Pad 1 [PD_7] de C7 sur B.Cu
+    @(108,0000 mm, 122,9700 mm): Pad 1 [PD_7] de R7 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(105,5000 mm, 115,5000 mm): Pad 2 [PD_7] de D7 sur F.Cu
+    @(103,9375 mm, 120,8125 mm): Pad 9 [PD_7] de U2 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(104,5875 mm, 120,8125 mm): Pad 8 [OUT_7] de U2 sur B.Cu
+    @(105,0000 mm, 124,8700 mm): Pad 2 [OUT_7] de C7 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(105,0000 mm, 124,8700 mm): Pad 2 [OUT_7] de C7 sur B.Cu
+    @(108,0000 mm, 124,7950 mm): Pad 2 [OUT_7] de R7 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(105,0000 mm, 124,8700 mm): Pad 2 [OUT_7] de C7 sur B.Cu
+    @(102,5000 mm, 153,0000 mm): Pad 10 [OUT_7] de J1 sur F.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(97,0000 mm, 123,0500 mm): Pad 1 [PD_8] de C8 sur B.Cu
+    @(100,0000 mm, 123,0875 mm): Pad 1 [PD_8] de R8 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(100,0000 mm, 123,0875 mm): Pad 1 [PD_8] de R8 sur B.Cu
+    @(101,3375 mm, 120,8125 mm): Pad 13 [PD_8] de U2 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(101,3375 mm, 120,8125 mm): Pad 13 [PD_8] de U2 sur B.Cu
+    @(105,5500 mm, 110,5000 mm): Pad 2 [PD_8] de D8 sur F.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(97,0000 mm, 124,9500 mm): Pad 2 [OUT_8] de C8 sur B.Cu
+    @(100,0000 mm, 124,9125 mm): Pad 2 [OUT_8] de R8 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(100,0000 mm, 124,9125 mm): Pad 2 [OUT_8] de R8 sur B.Cu
+    @(100,6875 mm, 120,8125 mm): Pad 14 [OUT_8] de U2 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(103,0000 mm, 153,0000 mm): Pad 11 [OUT_8] de J1 sur F.Cu
+    @(100,0000 mm, 124,9125 mm): Pad 2 [OUT_8] de R8 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(100,0000 mm, 92,9125 mm): Pad 2 [OUT_9] de R9 sur B.Cu
+    @(96,9700 mm, 92,9300 mm): Pad 2 [OUT_9] de C9 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(100,6875 mm, 95,0875 mm): Pad 1 [OUT_9] de U3 sur B.Cu
+    @(100,0000 mm, 92,9125 mm): Pad 2 [OUT_9] de R9 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(103,5000 mm, 153,0000 mm): Pad 12 [OUT_9] de J1 sur F.Cu
+    @(100,6875 mm, 95,0875 mm): Pad 1 [OUT_9] de U3 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(100,0000 mm, 91,0875 mm): Pad 1 [PD_9] de R9 sur B.Cu
+    @(96,9700 mm, 91,0300 mm): Pad 1 [PD_9] de C9 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(101,3375 mm, 95,0875 mm): Pad 2 [PD_9] de U3 sur B.Cu
+    @(100,0000 mm, 91,0875 mm): Pad 1 [PD_9] de R9 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(105,5500 mm, 105,5000 mm): Pad 2 [PD_9] de D9 sur F.Cu
+    @(101,3375 mm, 95,0875 mm): Pad 2 [PD_9] de U3 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(104,5875 mm, 95,0875 mm): Pad 7 [OUT_10] de U3 sur B.Cu
+    @(104,0000 mm, 153,0000 mm): Pad 13 [OUT_10] de J1 sur F.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(105,0000 mm, 92,9000 mm): Pad 2 [OUT_10] de C10 sur B.Cu
+    @(104,5875 mm, 95,0875 mm): Pad 7 [OUT_10] de U3 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(108,0300 mm, 92,8825 mm): Pad 2 [OUT_10] de R10 sur B.Cu
+    @(105,0000 mm, 92,9000 mm): Pad 2 [OUT_10] de C10 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(103,9375 mm, 95,0875 mm): Pad 6 [PD_10] de U3 sur B.Cu
+    @(105,5500 mm, 100,5000 mm): Pad 2 [PD_10] de D10 sur F.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(105,0000 mm, 91,0000 mm): Pad 1 [PD_10] de C10 sur B.Cu
+    @(103,9375 mm, 95,0875 mm): Pad 6 [PD_10] de U3 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(108,0300 mm, 91,0575 mm): Pad 1 [PD_10] de R10 sur B.Cu
+    @(105,0000 mm, 91,0000 mm): Pad 1 [PD_10] de C10 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(103,9375 mm, 100,8125 mm): Pad 9 [PD_11] de U3 sur B.Cu
+    @(105,0000 mm, 102,9700 mm): Pad 1 [PD_11] de C11 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(105,0000 mm, 102,9700 mm): Pad 1 [PD_11] de C11 sur B.Cu
+    @(108,0000 mm, 103,0075 mm): Pad 1 [PD_11] de R11 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(105,6000 mm, 95,5000 mm): Pad 2 [PD_11] de D11 sur F.Cu
+    @(103,9375 mm, 100,8125 mm): Pad 9 [PD_11] de U3 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(104,5875 mm, 100,8125 mm): Pad 8 [OUT_11] de U3 sur B.Cu
+    @(105,0000 mm, 104,8700 mm): Pad 2 [OUT_11] de C11 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(105,0000 mm, 104,8700 mm): Pad 2 [OUT_11] de C11 sur B.Cu
+    @(108,0000 mm, 104,8325 mm): Pad 2 [OUT_11] de R11 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(105,0000 mm, 104,8700 mm): Pad 2 [OUT_11] de C11 sur B.Cu
+    @(104,5000 mm, 153,0000 mm): Pad 14 [OUT_11] de J1 sur F.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(97,5000 mm, 103,0500 mm): Pad 1 [PD_12] de C12 sur B.Cu
+    @(100,5000 mm, 103,0000 mm): Pad 1 [PD_12] de R12 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(100,5000 mm, 103,0000 mm): Pad 1 [PD_12] de R12 sur B.Cu
+    @(101,3375 mm, 100,8125 mm): Pad 13 [PD_12] de U3 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(105,5500 mm, 90,5000 mm): Pad 2 [PD_12] de D12 sur F.Cu
+    @(101,3375 mm, 100,8125 mm): Pad 13 [PD_12] de U3 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(97,5000 mm, 104,9500 mm): Pad 2 [OUT_12] de C12 sur B.Cu
+    @(100,5000 mm, 104,8250 mm): Pad 2 [OUT_12] de R12 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(100,5000 mm, 104,8250 mm): Pad 2 [OUT_12] de R12 sur B.Cu
+    @(100,6875 mm, 100,8125 mm): Pad 14 [OUT_12] de U3 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(105,0000 mm, 153,0000 mm): Pad 15 [OUT_12] de J1 sur F.Cu
+    @(100,5000 mm, 104,8250 mm): Pad 2 [OUT_12] de R12 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(100,0000 mm, 72,8250 mm): Pad 2 [OUT_13] de R13 sur B.Cu
+    @(97,0000 mm, 72,8250 mm): Pad 2 [OUT_13] de C13 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(100,6875 mm, 75,0875 mm): Pad 1 [OUT_13] de U4 sur B.Cu
+    @(100,0000 mm, 72,8250 mm): Pad 2 [OUT_13] de R13 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(105,5000 mm, 153,0000 mm): Pad 16 [OUT_13] de J1 sur F.Cu
+    @(100,6875 mm, 75,0875 mm): Pad 1 [OUT_13] de U4 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(100,0000 mm, 71,0000 mm): Pad 1 [PD_13] de R13 sur B.Cu
+    @(97,0000 mm, 70,9250 mm): Pad 1 [PD_13] de C13 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(101,3375 mm, 75,0875 mm): Pad 2 [PD_13] de U4 sur B.Cu
+    @(100,0000 mm, 71,0000 mm): Pad 1 [PD_13] de R13 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(105,5500 mm, 85,5000 mm): Pad 2 [PD_13] de D13 sur F.Cu
+    @(101,3375 mm, 75,0875 mm): Pad 2 [PD_13] de U4 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(103,9375 mm, 75,0875 mm): Pad 6 [PD_14] de U4 sur B.Cu
+    @(105,5500 mm, 80,5000 mm): Pad 2 [PD_14] de D14 sur F.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(105,0000 mm, 71,0000 mm): Pad 1 [PD_14] de C14 sur B.Cu
+    @(103,9375 mm, 75,0875 mm): Pad 6 [PD_14] de U4 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(108,0000 mm, 71,0375 mm): Pad 1 [PD_14] de R14 sur B.Cu
+    @(105,0000 mm, 71,0000 mm): Pad 1 [PD_14] de C14 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(104,5875 mm, 75,0875 mm): Pad 7 [OUT_14] de U4 sur B.Cu
+    @(106,0000 mm, 153,0000 mm): Pad 17 [OUT_14] de J1 sur F.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(105,0000 mm, 72,9000 mm): Pad 2 [OUT_14] de C14 sur B.Cu
+    @(104,5875 mm, 75,0875 mm): Pad 7 [OUT_14] de U4 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(108,0000 mm, 72,8625 mm): Pad 2 [OUT_14] de R14 sur B.Cu
+    @(105,0000 mm, 72,9000 mm): Pad 2 [OUT_14] de C14 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(104,5875 mm, 80,8125 mm): Pad 8 [OUT_15] de U4 sur B.Cu
+    @(105,0000 mm, 84,9500 mm): Pad 2 [OUT_15] de C15 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(105,0000 mm, 84,9500 mm): Pad 2 [OUT_15] de C15 sur B.Cu
+    @(108,0000 mm, 84,9125 mm): Pad 2 [OUT_15] de R15 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(105,0000 mm, 84,9500 mm): Pad 2 [OUT_15] de C15 sur B.Cu
+    @(106,5000 mm, 153,0000 mm): Pad 18 [OUT_15] de J1 sur F.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(103,9375 mm, 80,8125 mm): Pad 9 [PD_15] de U4 sur B.Cu
+    @(105,0000 mm, 83,0500 mm): Pad 1 [PD_15] de C15 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(105,0000 mm, 83,0500 mm): Pad 1 [PD_15] de C15 sur B.Cu
+    @(108,0000 mm, 83,0875 mm): Pad 1 [PD_15] de R15 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(105,6000 mm, 75,5000 mm): Pad 2 [PD_15] de D15 sur F.Cu
+    @(103,9375 mm, 80,8125 mm): Pad 9 [PD_15] de U4 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(97,0000 mm, 82,9250 mm): Pad 1 [PD_16] de C16 sur B.Cu
+    @(100,0000 mm, 83,0000 mm): Pad 1 [PD_16] de R16 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(100,0000 mm, 83,0000 mm): Pad 1 [PD_16] de R16 sur B.Cu
+    @(101,3375 mm, 80,8125 mm): Pad 13 [PD_16] de U4 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(101,3375 mm, 80,8125 mm): Pad 13 [PD_16] de U4 sur B.Cu
+    @(105,5500 mm, 70,5000 mm): Pad 2 [PD_16] de D16 sur F.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(97,0000 mm, 84,8250 mm): Pad 2 [OUT_16] de C16 sur B.Cu
+    @(100,0000 mm, 84,8250 mm): Pad 2 [OUT_16] de R16 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(100,0000 mm, 84,8250 mm): Pad 2 [OUT_16] de R16 sur B.Cu
+    @(100,6875 mm, 80,8125 mm): Pad 14 [OUT_16] de U4 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(107,0000 mm, 153,0000 mm): Pad 19 [OUT_16] de J1 sur F.Cu
+    @(100,0000 mm, 84,8250 mm): Pad 2 [OUT_16] de R16 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(100,0000 mm, 51,8250 mm): Pad 2 [OUT_17] de R17 sur B.Cu
+    @(97,0000 mm, 51,8625 mm): Pad 2 [OUT_17] de C17 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(100,6000 mm, 54,1375 mm): Pad 1 [OUT_17] de U5 sur B.Cu
+    @(100,0000 mm, 51,8250 mm): Pad 2 [OUT_17] de R17 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(107,5000 mm, 153,0000 mm): Pad 20 [OUT_17] de J1 sur F.Cu
+    @(100,6000 mm, 54,1375 mm): Pad 1 [OUT_17] de U5 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(100,0000 mm, 50,0000 mm): Pad 1 [PD_17] de R17 sur B.Cu
+    @(97,0000 mm, 49,9625 mm): Pad 1 [PD_17] de C17 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(101,2500 mm, 54,1375 mm): Pad 2 [PD_17] de U5 sur B.Cu
+    @(100,0000 mm, 50,0000 mm): Pad 1 [PD_17] de R17 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(105,6000 mm, 65,5000 mm): Pad 2 [PD_17] de D17 sur F.Cu
+    @(101,2500 mm, 54,1375 mm): Pad 2 [PD_17] de U5 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(103,8500 mm, 54,1375 mm): Pad 6 [PD_18] de U5 sur B.Cu
+    @(105,5500 mm, 60,5000 mm): Pad 2 [PD_18] de D18 sur F.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(105,0000 mm, 49,9625 mm): Pad 1 [PD_18] de C18 sur B.Cu
+    @(103,8500 mm, 54,1375 mm): Pad 6 [PD_18] de U5 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(108,0000 mm, 50,0000 mm): Pad 1 [PD_18] de R18 sur B.Cu
+    @(105,0000 mm, 49,9625 mm): Pad 1 [PD_18] de C18 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(104,5000 mm, 54,1375 mm): Pad 7 [OUT_18] de U5 sur B.Cu
+    @(108,0000 mm, 153,0000 mm): Pad 21 [OUT_18] de J1 sur F.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(105,0000 mm, 51,8625 mm): Pad 2 [OUT_18] de C18 sur B.Cu
+    @(104,5000 mm, 54,1375 mm): Pad 7 [OUT_18] de U5 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(108,0000 mm, 51,8250 mm): Pad 2 [OUT_18] de R18 sur B.Cu
+    @(105,0000 mm, 51,8625 mm): Pad 2 [OUT_18] de C18 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(97,2000 mm, 61,9625 mm): Pad 1 [PD_19] de C19 sur B.Cu
+    @(100,0000 mm, 62,0000 mm): Pad 1 [PD_19] de R19 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(100,0000 mm, 62,0000 mm): Pad 1 [PD_19] de R19 sur B.Cu
+    @(103,8500 mm, 59,8625 mm): Pad 9 [PD_19] de U5 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(103,8500 mm, 59,8625 mm): Pad 9 [PD_19] de U5 sur B.Cu
+    @(105,5500 mm, 55,5000 mm): Pad 2 [PD_19] de D19 sur F.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(97,2000 mm, 63,8625 mm): Pad 2 [OUT_19] de C19 sur B.Cu
+    @(100,0000 mm, 63,8250 mm): Pad 2 [OUT_19] de R19 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(100,0000 mm, 63,8250 mm): Pad 2 [OUT_19] de R19 sur B.Cu
+    @(104,5000 mm, 59,8625 mm): Pad 8 [OUT_19] de U5 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(108,5000 mm, 153,0000 mm): Pad 22 [OUT_19] de J1 sur F.Cu
+    @(100,0000 mm, 63,8250 mm): Pad 2 [OUT_19] de R19 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(98,5000 mm, 153,0000 mm): Pad 2 [+3.3V] de J1 sur F.Cu
+    @(99,4500 mm, 145,5000 mm): Pad 1 [+3.3V] de D1 sur F.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(99,4000 mm, 115,5000 mm): Pad 1 [+3.3V] de D7 sur F.Cu
+    @(102,6375 mm, 115,0875 mm): Pad 4 [+3.3V] de U2 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(99,4000 mm, 115,5000 mm): Pad 1 [+3.3V] de D7 sur F.Cu
+    @(99,4500 mm, 120,5000 mm): Pad 1 [+3.3V] de D6 sur F.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(99,4500 mm, 60,5000 mm): Pad 1 [+3.3V] de D18 sur F.Cu
+    @(99,4500 mm, 55,5000 mm): Pad 1 [+3.3V] de D19 sur F.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(99,4500 mm, 60,5000 mm): Pad 1 [+3.3V] de D18 sur F.Cu
+    @(99,5000 mm, 65,5000 mm): Pad 1 [+3.3V] de D17 sur F.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(99,4500 mm, 80,5000 mm): Pad 1 [+3.3V] de D14 sur F.Cu
+    @(99,4500 mm, 85,5000 mm): Pad 1 [+3.3V] de D13 sur F.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(99,4500 mm, 80,5000 mm): Pad 1 [+3.3V] de D14 sur F.Cu
+    @(99,5000 mm, 75,5000 mm): Pad 1 [+3.3V] de D15 sur F.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(99,4500 mm, 90,5000 mm): Pad 1 [+3.3V] de D12 sur F.Cu
+    @(99,4500 mm, 85,5000 mm): Pad 1 [+3.3V] de D13 sur F.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(99,4500 mm, 90,5000 mm): Pad 1 [+3.3V] de D12 sur F.Cu
+    @(99,5000 mm, 95,5000 mm): Pad 1 [+3.3V] de D11 sur F.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(99,4500 mm, 100,5000 mm): Pad 1 [+3.3V] de D10 sur F.Cu
+    @(99,5000 mm, 95,5000 mm): Pad 1 [+3.3V] de D11 sur F.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(99,4500 mm, 105,5000 mm): Pad 1 [+3.3V] de D9 sur F.Cu
+    @(99,4500 mm, 100,5000 mm): Pad 1 [+3.3V] de D10 sur F.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(99,4500 mm, 110,5000 mm): Pad 1 [+3.3V] de D8 sur F.Cu
+    @(99,4500 mm, 105,5000 mm): Pad 1 [+3.3V] de D9 sur F.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(99,4500 mm, 110,5000 mm): Pad 1 [+3.3V] de D8 sur F.Cu
+    @(99,4000 mm, 115,5000 mm): Pad 1 [+3.3V] de D7 sur F.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(99,4500 mm, 125,5000 mm): Pad 1 [+3.3V] de D5 sur F.Cu
+    @(99,4500 mm, 120,5000 mm): Pad 1 [+3.3V] de D6 sur F.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(99,4500 mm, 130,5000 mm): Pad 1 [+3.3V] de D4 sur F.Cu
+    @(99,4500 mm, 125,5000 mm): Pad 1 [+3.3V] de D5 sur F.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(99,4500 mm, 140,5000 mm): Pad 1 [+3.3V] de D2 sur F.Cu
+    @(99,4500 mm, 145,5000 mm): Pad 1 [+3.3V] de D1 sur F.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(99,5000 mm, 65,5000 mm): Pad 1 [+3.3V] de D17 sur F.Cu
+    @(99,4500 mm, 70,5000 mm): Pad 1 [+3.3V] de D16 sur F.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(99,5000 mm, 75,5000 mm): Pad 1 [+3.3V] de D15 sur F.Cu
+    @(102,6375 mm, 75,0875 mm): Pad 4 [+3.3V] de U4 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(99,5000 mm, 75,5000 mm): Pad 1 [+3.3V] de D15 sur F.Cu
+    @(99,4500 mm, 70,5000 mm): Pad 1 [+3.3V] de D16 sur F.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(99,5000 mm, 135,5000 mm): Pad 1 [+3.3V] de D3 sur F.Cu
+    @(99,4500 mm, 130,5000 mm): Pad 1 [+3.3V] de D4 sur F.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(99,5000 mm, 135,5000 mm): Pad 1 [+3.3V] de D3 sur F.Cu
+    @(99,4500 mm, 140,5000 mm): Pad 1 [+3.3V] de D2 sur F.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(102,5500 mm, 54,1375 mm): Pad 4 [+3.3V] de U5 sur B.Cu
+    @(99,4500 mm, 55,5000 mm): Pad 1 [+3.3V] de D19 sur F.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(102,6375 mm, 95,0875 mm): Pad 4 [+3.3V] de U3 sur B.Cu
+    @(99,5000 mm, 95,5000 mm): Pad 1 [+3.3V] de D11 sur F.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(102,6375 mm, 135,4375 mm): Pad 4 [+3.3V] de U1 sur B.Cu
+    @(99,5000 mm, 135,5000 mm): Pad 1 [+3.3V] de D3 sur F.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(98,0000 mm, 153,0000 mm): Pad 1 [GND] de J1 sur F.Cu
+    @(102,6375 mm, 141,1625 mm): Pad 11 [GND] de U1 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(102,6375 mm, 80,8125 mm): Pad 11 [GND] de U4 sur B.Cu
+    @(102,5500 mm, 59,8625 mm): Pad 11 [GND] de U5 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(102,6375 mm, 100,8125 mm): Pad 11 [GND] de U3 sur B.Cu
+    @(102,6375 mm, 80,8125 mm): Pad 11 [GND] de U4 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(102,6375 mm, 120,8125 mm): Pad 11 [GND] de U2 sur B.Cu
+    @(102,6375 mm, 100,8125 mm): Pad 11 [GND] de U3 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(102,6375 mm, 141,1625 mm): Pad 11 [GND] de U1 sur B.Cu
+    @(102,6375 mm, 120,8125 mm): Pad 11 [GND] de U2 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(101,9000 mm, 59,8625 mm): Pad 12 [V_ref] de U5 sur B.Cu
+    @(101,9000 mm, 54,1375 mm): Pad 3 [V_ref] de U5 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(101,9000 mm, 59,8625 mm): Pad 12 [V_ref] de U5 sur B.Cu
+    @(101,9875 mm, 75,0875 mm): Pad 3 [V_ref] de U4 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(101,9875 mm, 80,8125 mm): Pad 12 [V_ref] de U4 sur B.Cu
+    @(103,2875 mm, 80,8125 mm): Pad 10 [V_ref] de U4 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(101,9875 mm, 80,8125 mm): Pad 12 [V_ref] de U4 sur B.Cu
+    @(101,9875 mm, 75,0875 mm): Pad 3 [V_ref] de U4 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(101,9875 mm, 80,8125 mm): Pad 12 [V_ref] de U4 sur B.Cu
+    @(101,9875 mm, 95,0875 mm): Pad 3 [V_ref] de U3 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(101,9875 mm, 95,0875 mm): Pad 3 [V_ref] de U3 sur B.Cu
+    @(103,2875 mm, 95,0875 mm): Pad 5 [V_ref] de U3 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(101,9875 mm, 95,0875 mm): Pad 3 [V_ref] de U3 sur B.Cu
+    @(101,9875 mm, 100,8125 mm): Pad 12 [V_ref] de U3 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(101,9875 mm, 100,8125 mm): Pad 12 [V_ref] de U3 sur B.Cu
+    @(103,2875 mm, 100,8125 mm): Pad 10 [V_ref] de U3 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(101,9875 mm, 115,0875 mm): Pad 3 [V_ref] de U2 sur B.Cu
+    @(101,9875 mm, 100,8125 mm): Pad 12 [V_ref] de U3 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(101,9875 mm, 120,8125 mm): Pad 12 [V_ref] de U2 sur B.Cu
+    @(101,9875 mm, 115,0875 mm): Pad 3 [V_ref] de U2 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(101,9875 mm, 135,4375 mm): Pad 3 [V_ref] de U1 sur B.Cu
+    @(103,2875 mm, 135,4375 mm): Pad 5 [V_ref] de U1 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(101,9875 mm, 135,4375 mm): Pad 3 [V_ref] de U1 sur B.Cu
+    @(101,9875 mm, 120,8125 mm): Pad 12 [V_ref] de U2 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(101,9875 mm, 141,1625 mm): Pad 12 [V_ref] de U1 sur B.Cu
+    @(103,2875 mm, 141,1625 mm): Pad 10 [V_ref] de U1 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(101,9875 mm, 141,1625 mm): Pad 12 [V_ref] de U1 sur B.Cu
+    @(101,9875 mm, 135,4375 mm): Pad 3 [V_ref] de U1 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(101,9875 mm, 141,1625 mm): Pad 12 [V_ref] de U1 sur B.Cu
+    @(99,0000 mm, 153,0000 mm): Pad 3 [V_ref] de J1 sur F.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(103,2000 mm, 54,1375 mm): Pad 5 [V_ref] de U5 sur B.Cu
+    @(101,9000 mm, 54,1375 mm): Pad 3 [V_ref] de U5 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(103,2000 mm, 59,8625 mm): Pad 10 [V_ref] de U5 sur B.Cu
+    @(101,9000 mm, 59,8625 mm): Pad 12 [V_ref] de U5 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(103,2875 mm, 75,0875 mm): Pad 5 [V_ref] de U4 sur B.Cu
+    @(101,9875 mm, 75,0875 mm): Pad 3 [V_ref] de U4 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(103,2875 mm, 115,0875 mm): Pad 5 [V_ref] de U2 sur B.Cu
+    @(101,9875 mm, 115,0875 mm): Pad 3 [V_ref] de U2 sur B.Cu
+[unconnected_items]: Connexion manquante entre les éléments
+    Forçage local; error
+    @(103,2875 mm, 120,8125 mm): Pad 10 [V_ref] de U2 sur B.Cu
+    @(101,9875 mm, 120,8125 mm): Pad 12 [V_ref] de U2 sur B.Cu
+
+** Found 0 Footprint errors **
+
+** End of Report **
