@@ -1,4 +1,8 @@
 #!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 VIEIL Thierry
+
 """
 Reconstruction d'image X en temps réel (Déconvolution MURA 61 x 19)
 Lit le flux USB-Série de l'ESP32-S3 (MicroPython / Thonny) et affiche l'image 2D en direct.
